@@ -1,0 +1,8 @@
+build/
+.cache/
+*.exe
+*.o
+*.a
+CMakeUserPresets.json
+.vs/
+.vscode/
